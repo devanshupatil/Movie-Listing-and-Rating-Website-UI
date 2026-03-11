@@ -52,3 +52,4 @@ A premium, highly interactive movie listing and rating website built with Vanill
 
 ## Deployment
 This project is Vite-based and can easily be deployed to platforms like **GitHub Pages**, **Netlify**, or **Vercel** by simply pointing the build command to `npm run build` and the output directory to `dist`.
+# Movie-Listing-and-Rating-Website-UI
